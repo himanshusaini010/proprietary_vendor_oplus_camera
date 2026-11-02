@@ -371,8 +371,6 @@ blob_fixups = {
 
 namespace_imports = [
     'hardware/oplus',
-    'vendor/oneplus/infiniti',
-    'vendor/oneplus/sm8850-common',
     'vendor/oplus/camera/infiniti/blobs',
 ]
 
