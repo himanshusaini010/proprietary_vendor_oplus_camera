@@ -1,9 +1,10 @@
 From: Jen <jendermine@gmail.com>
 Subject: [PATCH] Open any gallery when OnePlus Gallery is missing
+
 ---
 diff --git a/smali/co/aospa/camera/AnyGallery$1.smali b/smali/co/aospa/camera/AnyGallery$1.smali
 new file mode 100644
-index 00000000..a957fd17
+index 0000000000000000000000000000000000000000..ca76346c94e45709013fa632e704afa5f2eda81a
 --- /dev/null
 +++ b/smali/co/aospa/camera/AnyGallery$1.smali
 @@ -0,0 +1,125 @@
@@ -134,7 +135,7 @@ index 00000000..a957fd17
 +.end method
 diff --git a/smali/co/aospa/camera/AnyGallery.smali b/smali/co/aospa/camera/AnyGallery.smali
 new file mode 100644
-index 00000000..1f1806dc
+index 0000000000000000000000000000000000000000..d5f93759aa0741ab01ddc89b272622aae5751ac1
 --- /dev/null
 +++ b/smali/co/aospa/camera/AnyGallery.smali
 @@ -0,0 +1,509 @@
@@ -647,135 +648,39 @@ index 00000000..1f1806dc
 +    :goto_21
 +    return-void
 +.end method
-diff --git a/smali/com/oplus/camera/CameraManager$f.smali b/smali/com/oplus/camera/CameraManager$f.smali
-index d2a52e4a..93fb3c30 100644
---- a/smali/com/oplus/camera/CameraManager$f.smali
-+++ b/smali/com/oplus/camera/CameraManager$f.smali
-@@ -1982,6 +1982,26 @@
+diff --git a/smali_classes12/com/oplus/camera/helper/GalleryHelper.smali b/smali_classes12/com/oplus/camera/helper/GalleryHelper.smali
+index 40c05e4ecfc033c88b4196c94620af39dc700496..c16774361a8ee015e299be400cbd3e418eb2508e 100644
+--- a/smali_classes12/com/oplus/camera/helper/GalleryHelper.smali
++++ b/smali_classes12/com/oplus/camera/helper/GalleryHelper.smali
+@@ -6041,7 +6041,7 @@
+ .end method
  
-     if-nez v5, :cond_a
+ .method public final q(Landroid/content/Intent;ZLandroid/net/Uri;)V
+-    .locals 2
++    .locals 6
  
-+    iget-object v6, v13, Lcom/oplus/camera/helper/GalleryHelper;->a:Landroid/app/Activity;
-+
-+    iget-object v5, v0, Lvj/h;->c:Landroid/net/Uri;
-+
-+    iget-object v7, v0, Lvj/h;->d:Ljava/lang/String;
-+
-+    invoke-static {v12}, Lcom/oplus/camera/CameraManager;->G(Lcom/oplus/camera/CameraManager;)Lqj/l0;
-+
-+    move-result-object v8
-+
-+    invoke-virtual {v8}, Lqj/l0;->B1()Lcom/oplus/camera/ui/control/CameraControlUI;
-+
-+    move-result-object v8
-+
-+    invoke-virtual {v8}, Lcom/oplus/camera/ui/control/CameraControlUI;->Ja()Lcom/oplus/camera/control/ThumbImageView;
-+
-+    move-result-object v8
-+
-+    invoke-static {v6, v5, v7, v8}, Lco/aospa/camera/AnyGallery;->open(Landroid/app/Activity;Landroid/net/Uri;Ljava/lang/String;Landroid/view/View;)V
-+
-     invoke-static {}, Lcom/oplus/camera/util/h1;->b()Lcom/oplus/camera/util/h1;
- 
-     move-result-object v5
-diff --git a/smali/y4/t6.smali b/smali/y4/t6.smali
-index b4c491b2..a2509175 100644
---- a/smali/y4/t6.smali
-+++ b/smali/y4/t6.smali
-@@ -287,7 +287,6 @@
-     move-result p0
- 
-     .line 129
--    if-nez p0, :cond_4
- 
-     .line 130
-     .line 131
-diff --git a/smali_classes12/com/oplus/camera/ui/control/b$f.smali b/smali_classes12/com/oplus/camera/ui/control/b$f.smali
-index bba5b52f..fc976845 100644
---- a/smali_classes12/com/oplus/camera/ui/control/b$f.smali
-+++ b/smali_classes12/com/oplus/camera/ui/control/b$f.smali
-@@ -1229,11 +1229,11 @@
- 
-     .line 59
-     .line 60
--    iget-boolean v5, v5, Lcom/oplus/camera/ui/control/b;->k:Z
-+
+     .line 1
+     new-instance v0, Ll6/kd;
+@@ -6161,6 +6161,22 @@
  
      .line 61
+     :cond_0
++    # Any gallery fallback: stock only logs an error when the OnePlus
++    # Gallery is missing; open any installed gallery instead.
++    iget-object v2, p0, Lcom/oplus/camera/helper/GalleryHelper;->a:Landroid/app/Activity;
++
++    invoke-virtual {v2}, Landroid/app/Activity;->getContentResolver()Landroid/content/ContentResolver;
++
++    move-result-object v3
++
++    invoke-virtual {v3, p3}, Landroid/content/ContentResolver;->getType(Landroid/net/Uri;)Ljava/lang/String;
++
++    move-result-object v3
++
++    iget-object v4, p0, Lcom/oplus/camera/helper/GalleryHelper;->t:Lcom/oplus/camera/common/view/ThumbnailImageTransitionView;
++
++    invoke-static {v2, p3, v3, v4}, Lco/aospa/camera/AnyGallery;->open(Landroid/app/Activity;Landroid/net/Uri;Ljava/lang/String;Landroid/view/View;)V
++
+     new-instance p0, Luf/b;
+ 
      .line 62
--    if-nez v5, :cond_9
-+
- 
-     .line 63
-     .line 64
-@@ -1310,6 +1310,33 @@
-     .line 98
-     invoke-virtual {v0, v1, p1}, Lcom/oplus/camera/ui/control/b;->B(ILvj/h;)V
- 
-+    iget-object v0, v0, Lcom/oplus/camera/ui/control/b;->e:Lcom/oplus/camera/control/ThumbImageView;
-+
-+    if-eqz v0, :anygallery_thumb_done
-+
-+    if-eqz p1, :anygallery_thumb_done
-+
-+    invoke-virtual {p1}, Lvj/h;->f()Landroid/graphics/Bitmap;
-+
-+    move-result-object v1
-+
-+    if-nez v1, :anygallery_thumb_have
-+
-+    invoke-virtual {p1}, Lvj/h;->u()Landroid/graphics/Bitmap;
-+
-+    move-result-object v1
-+
-+    if-eqz v1, :anygallery_thumb_done
-+
-+    :anygallery_thumb_have
-+    const/4 v4, 0x0
-+
-+    const/4 v5, 0x1
-+
-+    invoke-virtual {v0, v1, v4, v4, v5}, Lcom/oplus/camera/control/ThumbImageView;->H0(Landroid/graphics/Bitmap;IZZ)V
-+
-+    :anygallery_thumb_done
-+
-     .line 99
-     .line 100
-     .line 101
-diff --git a/smali_classes12/com/oplus/camera/ui/control/b.smali b/smali_classes12/com/oplus/camera/ui/control/b.smali
-index a2d69df1..2748b7cd 100644
---- a/smali_classes12/com/oplus/camera/ui/control/b.smali
-+++ b/smali_classes12/com/oplus/camera/ui/control/b.smali
-@@ -683,11 +683,11 @@
- 
-     .line 37
-     .line 38
--    iget-boolean v0, p0, Lcom/oplus/camera/ui/control/b;->k:Z
-+
- 
-     .line 39
-     .line 40
--    if-nez v0, :cond_b
-+
- 
-     .line 41
-     .line 42
-@@ -1475,15 +1475,15 @@
-     .line 28
-     .line 29
-     :cond_1
--    iget-boolean v0, p0, Lcom/oplus/camera/ui/control/b;->k:Z
-+
- 
-     .line 30
-     .line 31
--    if-eqz v0, :cond_2
-+
- 
-     .line 32
-     .line 33
--    return-void
-+
- 
-     .line 34
-     :cond_2

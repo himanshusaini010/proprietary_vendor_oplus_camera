@@ -2,9 +2,10 @@ From: jendermine <jendermine@gmail.com>
 Subject: [PATCH] Use default font instead of OPlus specific ones
 
 ---
-diff --git a/smali/d6/t3.smali b/smali/d6/t3.smali
---- a/smali/d6/t3.smali
-+++ b/smali/d6/t3.smali
+diff --git a/smali/t7/n3.smali b/smali/t7/n3.smali
+index d4976cdf537bf20b65aed18d1c2c9905c1527cb2..9060a77f9a341bbd85e3ed1f41fabcfd8b632480 100644
+--- a/smali/t7/n3.smali
++++ b/smali/t7/n3.smali
 @@ -263,300 +263,13 @@
  .end method
  
@@ -13,7 +14,7 @@ diff --git a/smali/d6/t3.smali b/smali/d6/t3.smali
 +    .locals 1
  
      .line 1
--    sget-object v0, Ld6/l0;->a:Landroid/graphics/Typeface;
+-    sget-object v0, Lt7/j0;->a:Landroid/graphics/Typeface;
 +    sget-object v0, Landroid/graphics/Typeface;->DEFAULT:Landroid/graphics/Typeface;
  
      .line 2
@@ -115,7 +116,7 @@ diff --git a/smali/d6/t3.smali b/smali/d6/t3.smali
 -    .line 48
 -    .line 49
 -    :try_start_1
--    sget-boolean v3, Ld6/t3;->q:Z
+-    sget-boolean v3, Lt7/n3;->q:Z
 -
 -    .line 50
 -    .line 51
@@ -196,7 +197,7 @@ diff --git a/smali/d6/t3.smali b/smali/d6/t3.smali
 -
 -    .line 87
 -    :cond_0
--    sget-boolean p0, Ld6/t3;->q:Z
+-    sget-boolean p0, Lt7/n3;->q:Z
 -
 -    .line 88
 -    .line 89
@@ -242,7 +243,7 @@ diff --git a/smali/d6/t3.smali b/smali/d6/t3.smali
 -
 -    .line 106
 -    .line 107
--    invoke-static {v0, v1, p0}, Lu6/a;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+-    invoke-static {v0, v1, p0}, Lm8/c;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 -    :try_end_2
 -    .catch Ljava/lang/NoSuchFieldError; {:try_start_2 .. :try_end_2} :catch_0
 -    .catch Ljava/lang/NoSuchMethodError; {:try_start_2 .. :try_end_2} :catch_0
@@ -288,19 +289,19 @@ diff --git a/smali/d6/t3.smali b/smali/d6/t3.smali
 -    move-result-object p0
 -
 -    .line 129
--    invoke-static {v0, p0}, Lu6/a;->h(Ljava/lang/String;Ljava/lang/String;)V
+-    invoke-static {v0, p0}, Lm8/c;->h(Ljava/lang/String;Ljava/lang/String;)V
 -
 -    .line 130
 -    .line 131
 -    .line 132
 -    :cond_1
 -    :goto_2
--    sput-object v2, Ld6/l0;->a:Landroid/graphics/Typeface;
+-    sput-object v2, Lt7/j0;->a:Landroid/graphics/Typeface;
 -
 -    .line 133
 -    .line 134
 -    :cond_2
--    sget-object p0, Ld6/l0;->a:Landroid/graphics/Typeface;
+-    sget-object p0, Lt7/j0;->a:Landroid/graphics/Typeface;
 -
 -    .line 135
 -    .line 136

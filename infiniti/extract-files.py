@@ -204,10 +204,12 @@ def verify(label: str, *checks: Check):
 
 OPLUSCAMERA_CHECKS = (
     # patches/0001: OPlus fonts swapped for the system default typeface.
+    # Infiniti's TypeFaceUtil landed at t7/n3 (aston's d6/t3; the base typeface
+    # cache field it read is Lt7/j0;->a).
     Check(
         '0001 default font',
         'Landroid/graphics/Typeface;->DEFAULT:Landroid/graphics/Typeface;',
-        'smali/d6/t3.smali',
+        'smali/t7/n3.smali',
     ),
     # patches/0002: the oplus-only android:permission attributes are removed.
     Check(
