@@ -449,6 +449,11 @@ if __name__ == '__main__':
     utils = ExtractUtils.device(module)
     utils.run()
 
+    # The regenerated blobs/Android.bp must carry ignore_max_page_size again,
+    # see max_page_size_fixup.py for why.
+    import max_page_size_fixup
+    max_page_size_fixup.patch_android_bp()
+
     verify_packed_artifacts()
     if not report_verification():
         sys.exit(1)

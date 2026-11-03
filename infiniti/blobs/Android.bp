@@ -144,6 +144,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libAPSClient-alog-jni",
+    ignore_max_page_size: true,
     owner: "oplus/camera/infiniti",
     strip: {
         none: true,
@@ -172,6 +173,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libAPSClient-cmd-jni-extension.oplus",
+    ignore_max_page_size: true,
     owner: "oplus/camera/infiniti",
     strip: {
         none: true,
@@ -200,6 +202,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libAPSClient-cmd-jni",
+    ignore_max_page_size: true,
     owner: "oplus/camera/infiniti",
     strip: {
         none: true,
@@ -228,6 +231,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libAPSClient-jni",
+    ignore_max_page_size: true,
     owner: "oplus/camera/infiniti",
     strip: {
         none: true,
@@ -256,6 +260,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libAncFilter_jni",
+    ignore_max_page_size: true,
     owner: "oplus/camera/infiniti",
     strip: {
         none: true,
@@ -414,6 +419,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libApsAICompositionJni",
+    ignore_max_page_size: true,
     owner: "oplus/camera/infiniti",
     strip: {
         none: true,
@@ -472,6 +478,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libApsSuperEISPreviewJni",
+    ignore_max_page_size: true,
     owner: "oplus/camera/infiniti",
     strip: {
         none: true,
@@ -562,6 +569,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libCombineLut",
+    ignore_max_page_size: true,
     owner: "oplus/camera/infiniti",
     strip: {
         none: true,
@@ -588,6 +596,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libCombineLutJni",
+    ignore_max_page_size: true,
     owner: "oplus/camera/infiniti",
     strip: {
         none: true,
@@ -648,6 +657,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libHdrTransform-platform-jni",
+    ignore_max_page_size: true,
     owner: "oplus/camera/infiniti",
     strip: {
         none: true,
@@ -713,6 +723,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libHeifWinBufExchg-jni",
+    ignore_max_page_size: true,
     owner: "oplus/camera/infiniti",
     strip: {
         none: true,
@@ -829,6 +840,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libOplusStringJNI-extension.oplus",
+    ignore_max_page_size: true,
     owner: "oplus/camera/infiniti",
     strip: {
         none: true,
@@ -856,6 +868,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libOplusStringJNI",
+    ignore_max_page_size: true,
     owner: "oplus/camera/infiniti",
     strip: {
         none: true,
@@ -1063,6 +1076,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libarcsoft_panorama_burstcapture",
+    ignore_max_page_size: true,
     owner: "oplus/camera/infiniti",
     strip: {
         none: true,
@@ -1087,6 +1101,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libarcsoft_wideselfie",
+    ignore_max_page_size: true,
     owner: "oplus/camera/infiniti",
     strip: {
         none: true,
@@ -1292,6 +1307,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libjni_burstpmk",
+    ignore_max_page_size: true,
     owner: "oplus/camera/infiniti",
     strip: {
         none: true,
@@ -1349,6 +1365,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libjnisingleblur_api",
+    ignore_max_page_size: true,
     owner: "oplus/camera/infiniti",
     strip: {
         none: true,
@@ -1377,6 +1394,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libjnistblur_api",
+    ignore_max_page_size: true,
     owner: "oplus/camera/infiniti",
     strip: {
         none: true,
@@ -1405,6 +1423,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "liblivephoto.frc.jni",
+    ignore_max_page_size: true,
     owner: "oplus/camera/infiniti",
     strip: {
         none: true,
@@ -1570,6 +1589,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "liboplusdolbyeffect_4.1",
+    ignore_max_page_size: true,
     owner: "oplus/camera/infiniti",
     strip: {
         none: true,
@@ -1667,6 +1687,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libortc_so.oplus",
+    ignore_max_page_size: true,
     owner: "oplus/camera/infiniti",
     strip: {
         none: true,
@@ -1718,6 +1739,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libsingle_camera_bokeh2_native",
+    ignore_max_page_size: true,
     owner: "oplus/camera/infiniti",
     strip: {
         none: true,
@@ -1746,6 +1768,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libsingle_camera_bokeh_native",
+    ignore_max_page_size: true,
     owner: "oplus/camera/infiniti",
     strip: {
         none: true,
@@ -1774,6 +1797,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libsoundtouch.oplus",
+    ignore_max_page_size: true,
     owner: "oplus/camera/infiniti",
     strip: {
         none: true,
@@ -1799,6 +1823,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libsoundtouch_jni.oplus",
+    ignore_max_page_size: true,
     owner: "oplus/camera/infiniti",
     strip: {
         none: true,
@@ -1875,6 +1900,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libst_sticker_jni",
+    ignore_max_page_size: true,
     owner: "oplus/camera/infiniti",
     strip: {
         none: true,
@@ -1903,6 +1929,7 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libsuperNight.oplus",
+    ignore_max_page_size: true,
     owner: "oplus/camera/infiniti",
     strip: {
         none: true,
