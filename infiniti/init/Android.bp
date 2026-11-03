@@ -4,14 +4,14 @@
  */
 
 prebuilt_etc {
-    name: "init.oplus.camera.rc",
+    name: "init.oplus.camera-infiniti.rc",
     src: "init.oplus.camera.rc",
     sub_dir: "init",
     device_specific: true,
 }
 
 prebuilt_etc {
-    name: "init.oplus.camera.system_ext.rc",
+    name: "init.oplus.camera.system_ext-infiniti.rc",
     src: "init.oplus.camera.system_ext.rc",
     sub_dir: "init",
     system_ext_specific: true,
