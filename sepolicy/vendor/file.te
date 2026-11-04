@@ -4,3 +4,7 @@ type proc_ufs_file, fs_type, proc_type;
 # The secure FastRPC node, relabeled from vendor_xdsp_device so the camera app can
 # read it.
 type vendor_secure_fastrpc_device, dev_type;
+
+# The NSP FastRPC node, relabeled from vendor_qdsp_device so the camera app can
+# open it.
+type vendor_nsp_fastrpc_device, dev_type;

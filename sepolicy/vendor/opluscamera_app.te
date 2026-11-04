@@ -18,6 +18,8 @@ typeattribute opluscamera_app vendor_hal_dspmanager_client;
 allow opluscamera_app adsprpcd_file:dir r_dir_perms;
 allow opluscamera_app { adsprpcd_file public_adsprpcd_file }:file r_file_perms;
 allow opluscamera_app vendor_qdsp_device:chr_file { ioctl read };
+# The QNN HTP and ArcSoft HTP libraries open the NSP FastRPC node directly.
+allow opluscamera_app vendor_nsp_fastrpc_device:chr_file r_file_perms;
 get_prop(opluscamera_app, vendor_adsprpc_prop)
 
 # ArcSoft HDR offloads to a signed DSP process through the secure FastRPC node.
