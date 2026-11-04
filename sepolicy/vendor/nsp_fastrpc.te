@@ -1,0 +1,21 @@
+# Everything that uses vendor_qdsp_device on this platform, with the same access.
+allow {
+    hal_audio_default
+    hal_camera_default
+    vendor_adsprpcd
+    vendor_audioadsprpcd
+    vendor_cdsprpcd
+    vendor_dspservice
+    vendor_hexlpservice
+    vendor_qvrd_vndr
+} vendor_nsp_fastrpc_device:chr_file r_file_perms;
+
+allow {
+    appdomain
+    mediacodec
+    vendor_unsignedhexlpservice
+} vendor_nsp_fastrpc_device:chr_file { ioctl read };
+
+userdebug_or_eng(`
+  allow vendor_sysmonapp_app_test vendor_nsp_fastrpc_device:chr_file r_file_perms;
+')
