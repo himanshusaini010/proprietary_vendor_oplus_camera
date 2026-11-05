@@ -19,6 +19,7 @@ PRODUCT_PACKAGES += \
     vendor.oplus.hardware.cameraextension-V1-ndk_system \
     vendor.oplus.hardware.cameraextension@1.0 \
     vendor.oplus.hardware.virtual_device.camera.manager-V1-ndk \
+    libiccprofile \
     libAPSClient-alog-jni \
     libAPSClient-cmd-jni-extension.oplus \
     libAPSClient-cmd-jni \
@@ -84,6 +85,8 @@ PRODUCT_PACKAGES += \
     vendor.oplus.hardware.cameraMDM@1.0 \
     vendor.oplus.hardware.virtual_device.camera.manager@1.0 \
     libOplusSecurity \
+    libPDParamParser \
+    libalogencrypt \
     ExtensionsService \
     OplusAppPlatform \
     OplusCamera \
