@@ -67,6 +67,7 @@ PRODUCT_PACKAGES += \
     libmpbase_system_ext \
     liboplus-uah-client_system_ext \
     liboplusHeifDecoderImpl \
+    liboplusImageHdrImpl \
     liboplus_10bitHeif \
     liboplusdolbyeffect_4.1 \
     liboplusheifwriter \

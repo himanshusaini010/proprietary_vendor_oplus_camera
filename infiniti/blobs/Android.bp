@@ -1557,6 +1557,36 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "liboplusImageHdrImpl",
+    owner: "oplus/camera/infiniti",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/system_ext/lib64/liboplusImageHdrImpl.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libnativehelper",
+                "libutils",
+                "libjnigraphics",
+                "liboplus_10bitHeif",
+                "libnativewindow",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    system_ext_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "liboplus_10bitHeif",
     owner: "oplus/camera/infiniti",
     strip: {
