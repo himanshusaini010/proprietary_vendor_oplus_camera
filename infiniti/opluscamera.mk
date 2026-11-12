@@ -22,6 +22,7 @@ PRODUCT_PRODUCT_PROPERTIES += \
     persist.camera.override_enable=true \
     persist.camera.override_preview_hdr_support=false \
     persist.sys.camera.private.log.enable=debug,pre,mp \
+    persist.sys.feature.uhdr.support=true \
     persist.vendor.camera.privapp.list=com.oplus.camera \
     ro.build.version.oplus.api=38 \
     ro.build.version.oplus.sub_api=50 \
