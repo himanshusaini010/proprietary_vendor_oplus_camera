@@ -20,6 +20,7 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PRODUCT_PROPERTIES += \
     oplus.software.camera.10bit=1 \
     persist.camera.override_enable=true \
+    persist.camera.override_preview_hdr_support=false \
     persist.sys.camera.private.log.enable=debug,pre,mp \
     persist.sys.feature.uhdr.support=true \
     persist.vendor.camera.privapp.list=com.oplus.camera \
