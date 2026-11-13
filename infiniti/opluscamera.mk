@@ -29,6 +29,7 @@ PRODUCT_PRODUCT_PROPERTIES += \
     ro.build.version.oplus.api=38 \
     ro.build.version.oplus.sub_api=50 \
     ro.camera.disableHeicUltraHDR=true \
+    ro.camera.resultFmqSize=1048576 \
     ro.com.google.lens.oem_camera_package=com.oplus.camera \
     ro.com.google.lens.oem_image_package=com.oneplus.gallery \
     ro.oplus.camera.defercap.support=1 \
