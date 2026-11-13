@@ -33,6 +33,10 @@ PRODUCT_PRODUCT_PROPERTIES += \
     ro.oplus.system.camera.flashlight=com.oplus.motor.flashlight \
     ro.oplus.system.camera.name=com.oplus.camera
 
+# Portrait results are ~1 MB each and overflow the HAL's default result FMQ
+PRODUCT_VENDOR_PROPERTIES += \
+    ro.vendor.camera.res.fmq.size=4194304
+
 $(call soong_config_set,camera,target_ships_oplus_cam,true)
 $(call soong_config_set,camera,allow_nonincreasing_timestamps,true)
 
