@@ -1,0 +1,90 @@
+From 0000000000000000000000000000000000000000 Mon Sep 17 00:00:00 2001
+From: Sugakesshaa <sugakesshaa@pixelos.net>
+Date: Sat, 14 Nov 2026 22:32:26 +0800
+Subject: [PATCH 5/5] gallery: Remove the AI Editor from the photo editor
+
+The tools grouped under it (AI eraser, deblur, deglare, defog, best
+take, AI lighting, ...) need OPlus AI services that the ROM does not
+ship. Split them off the editor menu and drop them, without adding the
+AI Editor entry.
+---
+ .../com/oplus/aiunit/vision/c3p.smali         | 52 +++----------------
+ 1 file changed, 6 insertions(+), 46 deletions(-)
+
+diff --git a/smali_classes2/com/oplus/aiunit/vision/c3p.smali b/smali_classes2/com/oplus/aiunit/vision/c3p.smali
+index a0c50c8..0bfb267 100644
+--- a/smali_classes2/com/oplus/aiunit/vision/c3p.smali
++++ b/smali_classes2/com/oplus/aiunit/vision/c3p.smali
+@@ -573,6 +573,9 @@
+     goto :goto_0
+ 
+     :goto_3
++    # Always split the AI tools off the menu, see below
++    const/4 v5, 0x1
++
+     if-eqz v5, :cond_8
+ 
+     .line 115
+@@ -587,42 +590,7 @@
+     .line 122
+     invoke-direct {v6}, Ljava/util/ArrayList;-><init>()V
+ 
+-    .line 125
+-    sget v8, Lcom/oplus/gallery/photoeditor/R$array;->picture3d_editor_array_ai_assistant_id_array:I
+-
+-    .line 127
+-    sget v9, Lcom/oplus/gallery/photoeditor/R$array;->picture3d_editor_array_ai_assistant_icon_array:I
+-
+-    .line 129
+-    sget v10, Lcom/oplus/gallery/photoeditor/R$array;->picture3d_editor_array_ai_assistant_text_array:I
+-
+-    .line 131
+-    sget v11, Lcom/oplus/gallery/photoeditor/R$array;->picture3d_editor_array_ai_assistant_item_id_array:I
+-
+-    .line 133
+-    iget-object v4, v4, Lcom/oplus/aiunit/vision/b0d;->a:Landroid/app/Application;
+-
+-    .line 135
+-    invoke-static {v4, v8, v9, v10, v11}, Lcom/oplus/aiunit/vision/pce;->p(Landroid/content/Context;IIII)Ljava/util/ArrayList;
+-
+-    move-result-object v4
+-
+-    .line 139
+-    invoke-virtual {v4, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+-
+-    move-result-object v4
+-
+-    .line 143
+-    const-string v8, "get(...)"
+-
+-    .line 145
+-    invoke-static {v4, v8}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+-
+-    .line 148
+-    check-cast v4, Lcom/oplus/aiunit/vision/tsd;
+-
+-    .line 150
+-    invoke-virtual {v5, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
++    # No AI Editor entry: its tools need OPlus AI services the ROM does not have
+ 
+     .line 153
+     check-cast p1, Ljava/lang/Iterable;
+@@ -668,16 +636,8 @@
+ 
+     .line 185
+     :cond_7
+-    new-array p1, v0, [Ljava/util/List;
+-
+-    .line 187
+-    aput-object v5, p1, v1
+-
+-    .line 189
+-    aput-object v6, p1, v2
+-
+-    .line 191
+-    invoke-static {p1}, Lkotlin/collections/CollectionsKt;->listOf([Ljava/lang/Object;)Ljava/util/List;
++    # Only keep the menu, without the AI tools
++    invoke-static {v5}, Lkotlin/collections/CollectionsKt;->listOf(Ljava/lang/Object;)Ljava/util/List;
+ 
+     move-result-object p1
+ 
