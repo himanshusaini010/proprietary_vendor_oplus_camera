@@ -268,6 +268,12 @@ GALLERY_CHECKS = (
         'Report the Olive features as supported',
         'smali/com/oplus/aiunit/vision/u9a.smali',
     ),
+    # patches-gallery/0005: no AI Editor in the photo editor menu.
+    Check(
+        '0005 AI Editor removed',
+        'Only keep the menu, without the AI tools',
+        'smali_classes2/com/oplus/aiunit/vision/c3p.smali',
+    ),
 )
 
 # Repacked archives, checked after the extract as shipped in the blob repo.
