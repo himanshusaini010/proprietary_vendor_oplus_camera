@@ -3,7 +3,9 @@ LOCAL_PATH := vendor/oplus/camera/infiniti
 PRODUCT_PACKAGES += \
     android.hardware.graphics.common-V3-ndk.vendor \
     init.oplus.camera.rc \
-    init.oplus.camera.system_ext.rc
+    init.oplus.camera.system_ext.rc \
+    vendor.oplus.hardware.performance-V1-ndk \
+    vendor.oplus.hardware.sendextcamcmd-V2-ndk
 
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/permissions/oplus_google_lens_config.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/oplus_google_lens_config.xml \
