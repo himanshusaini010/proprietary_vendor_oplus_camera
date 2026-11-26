@@ -843,20 +843,27 @@ PRODUCT_PACKAGES += \
     libapssuspend-jni.oplus \
     libarcsoft_panorama_burstcapture \
     libarcsoft_wideselfie \
+    libatlasservice \
     libbase-stock \
     libbsproxy \
     libcsextimpl \
     libdolbyeffect_5.0 \
     libextendfile_system_ext \
+    libiatlasservice \
+    libimmlistservice \
     libjni_burstpmk \
     libjni_wideselfie \
     libjnisingleblur_api \
     libjnistblur_api \
     liblivephoto.frc.jni \
+    libmmlistparser \
     libmpbase_system_ext \
+    libolc \
     liboplus-uah-client_system_ext \
     liboplusHeifDecoderImpl \
     liboplus_10bitHeif \
+    liboplus_multimedia_kernel_event \
+    libopluscfgpolicy \
     liboplusdolbyeffect_5.0 \
     liboplusheifwriter \
     liboplushwui_jni \

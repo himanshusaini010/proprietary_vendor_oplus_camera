@@ -3024,6 +3024,38 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libatlasservice",
+    owner: "oplus/camera/infiniti",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/system_ext/lib64/libatlasservice.so",
+            ],
+            shared_libs: [
+                "libostatslog",
+                "liboplus_multimedia_kernel_event",
+                "libcutils",
+                "liblog",
+                "libutils",
+                "libbinder",
+                "libiatlasservice",
+                "libolc",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    system_ext_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libbase-stock",
     owner: "oplus/camera/infiniti",
     strip: {
@@ -3203,6 +3235,65 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libiatlasservice",
+    owner: "oplus/camera/infiniti",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/system_ext/lib64/libiatlasservice.so",
+            ],
+            shared_libs: [
+                "libsync",
+                "libbinder",
+                "libutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    system_ext_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libimmlistservice",
+    owner: "oplus/camera/infiniti",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/system_ext/lib64/libimmlistservice.so",
+            ],
+            shared_libs: [
+                "libsync",
+                "libbinder",
+                "libcutils",
+                "libutils",
+                "liblog",
+                "libmmlistparser",
+                "libiatlasservice",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    system_ext_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libjni_burstpmk",
     ignore_max_page_size: true,
     owner: "oplus/camera/infiniti",
@@ -3349,6 +3440,36 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libmmlistparser",
+    owner: "oplus/camera/infiniti",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/system_ext/lib64/libmmlistparser.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libopluscfgpolicy",
+                "libbase",
+                "libbinder",
+                "libutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    system_ext_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libmpbase_system_ext",
     stem: "libmpbase",
     owner: "oplus/camera/infiniti",
@@ -3362,6 +3483,33 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libc",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    system_ext_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libolc",
+    owner: "oplus/camera/infiniti",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/system_ext/lib64/libolc.so",
+            ],
+            shared_libs: [
+                "libutils",
+                "liblog",
+                "libbinder",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
             ],
         },
     },
@@ -3473,6 +3621,59 @@ cc_prebuilt_library_shared {
                 "libatlasservice",
                 "libmediandk",
                 "libdng_sdk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    system_ext_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "liboplus_multimedia_kernel_event",
+    owner: "oplus/camera/infiniti",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/system_ext/lib64/liboplus_multimedia_kernel_event.so",
+            ],
+            shared_libs: [
+                "libutils",
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    system_ext_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libopluscfgpolicy",
+    owner: "oplus/camera/infiniti",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/system_ext/lib64/libopluscfgpolicy.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
                 "libc++",
                 "libc",
                 "libm",
