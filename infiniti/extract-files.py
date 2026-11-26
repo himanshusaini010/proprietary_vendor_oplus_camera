@@ -342,6 +342,8 @@ def report_verification() -> bool:
     return True
 
 blob_fixups = {
+    'odm/etc/camera/config/camera_unit_feature_config.protobuf': blob_fixup()
+        .patch_file('blob-patches/camera_unit_feature_config.py'),
     (
         'odm/lib64/libAlgoProcess.so',
         'odm/lib64/libEISLive.so',
