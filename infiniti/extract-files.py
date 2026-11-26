@@ -338,6 +338,25 @@ def report_verification() -> bool:
     return True
 
 blob_fixups = {
+    (
+        'odm/lib64/libAlgoProcess.so',
+        'odm/lib64/libEISLive.so',
+        'odm/lib64/libFaceBeautyJni.so',
+        'odm/lib64/libFaceDistortionCorrection.so',
+        'odm/lib64/libOPAlgoCamAiBeautyFaceRetouchCn.so',
+        'odm/lib64/libOPAlgoCamAiUnifySkin.so',
+        'odm/lib64/libOPAlgoCamFaceBeautyCap.so',
+        'odm/lib64/libaiboost_te.so',
+    ): blob_fixup()
+        .clear_symbol_version('AHardwareBuffer_acquire')
+        .clear_symbol_version('AHardwareBuffer_allocate')
+        .clear_symbol_version('AHardwareBuffer_describe')
+        .clear_symbol_version('AHardwareBuffer_lock')
+        .clear_symbol_version('AHardwareBuffer_lockPlanes')
+        .clear_symbol_version('AHardwareBuffer_release')
+        .clear_symbol_version('AHardwareBuffer_unlock'),
+    'odm/lib64/libAlgoProcess.so': blob_fixup()
+        .replace_needed('android.hardware.graphics.common-V5-ndk.so', 'android.hardware.graphics.common-V7-ndk.so'),
     'system_ext/lib64/libAPSClient-cmd-jni.so': blob_fixup()
         .binary_regex_replace(b'libHeifEncoderWrapper\\.so', b'xibHeifEncoderWrapper.so')
         .binary_regex_replace(b'libNativeWinBuffExchange\\.so', b'xibNativeWinBuffExchange.so'),
@@ -381,7 +400,11 @@ blob_fixups = {
 
 namespace_imports = [
     'hardware/oplus',
+    'hardware/qcom-caf/sm8850',
+    'vendor/oneplus/infiniti',
+    'vendor/oneplus/sm8850-common',
     'vendor/oplus/camera/infiniti/blobs',
+    'vendor/qcom/opensource/commonsys-intf/display',
 ]
 
 module = ExtractUtilsModule(
