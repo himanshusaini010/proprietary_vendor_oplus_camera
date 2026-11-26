@@ -3,10 +3,10 @@ Subject: [PATCH] manifest: Get rid of oplus permissions
 
 ---
 diff --git a/AndroidManifest.xml b/AndroidManifest.xml
-index d891382c4ad384f386be26beb63234ba8d8c6fc7..edb3dbbc39133eefa8edb2c35095655c496e109b 100644
+index b03d133..8c51ec1 100644
 --- a/AndroidManifest.xml
 +++ b/AndroidManifest.xml
-@@ -261,7 +261,7 @@
+@@ -285,7 +285,7 @@
              <meta-data android:name="com.android.keyguard.layout" android:resource="@layout/start_fake_layout"/>
              <meta-data android:name="com.android.keyguard.layout.none.fold.remap" android:resource="@layout/start_fake_layout_none_fold_remap"/>
          </activity>
@@ -15,7 +15,7 @@ index d891382c4ad384f386be26beb63234ba8d8c6fc7..edb3dbbc39133eefa8edb2c35095655c
              <intent-filter>
                  <action android:name="oplus.media.action.STILL_IMAGE_CAMERA"/>
                  <category android:name="android.intent.category.DEFAULT"/>
-@@ -270,7 +270,7 @@
+@@ -294,7 +294,7 @@
              <meta-data android:name="com.android.keyguard.layout" android:resource="@layout/start_fake_layout"/>
              <meta-data android:name="com.android.keyguard.layout.none.fold.remap" android:resource="@layout/start_fake_layout_none_fold_remap"/>
          </activity>
@@ -24,7 +24,7 @@ index d891382c4ad384f386be26beb63234ba8d8c6fc7..edb3dbbc39133eefa8edb2c35095655c
              <intent-filter>
                  <action android:name="oplus.media.action.STILL_IMAGE_CAMERA_SECURE"/>
                  <category android:name="android.intent.category.DEFAULT"/>
-@@ -300,21 +300,21 @@
+@@ -324,21 +324,21 @@
                  <category android:name="android.intent.category.DEFAULT"/>
              </intent-filter>
          </activity>
@@ -49,7 +49,7 @@ index d891382c4ad384f386be26beb63234ba8d8c6fc7..edb3dbbc39133eefa8edb2c35095655c
              <intent-filter>
                  <action android:name="oplus.intent.action.AUTO_QUICK_CAPTURE_SET"/>
                  <category android:name="android.intent.category.DEFAULT"/>
-@@ -329,32 +329,32 @@
+@@ -360,33 +360,33 @@
              <meta-data android:name="com.android.settings.APP_PRIORITY" android:value="30010"/>
          </activity>
          <activity android:configChanges="mcc|mnc|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale" android:exported="false" android:launchMode="singleTop" android:name="com.oplus.camera.setting.ScreenOffActivity" android:resizeableActivity="false" android:screenOrientation="behind" android:showWhenLocked="true" android:taskAffinity="com.oplus.camera" android:theme="@style/ThemeCamera.FullScreen" android:windowSoftInputMode="stateAlwaysHidden|adjustPan"/>
@@ -74,6 +74,7 @@ index d891382c4ad384f386be26beb63234ba8d8c6fc7..edb3dbbc39133eefa8edb2c35095655c
                  <action android:name="oplus.intent.action.KEY_MAGIC_MESSENGER"/>
              </intent-filter>
          </service>
+         <provider android:authorities="com.oplus.camera.keymagic.launch_modes" android:exported="true" android:name="com.oplus.camera.feature.keymagic.KeyMagicLaunchModesProvider" android:permission="com.oplus.camera.permission.CAMERA_MAGIC_PROVIDER"/>
 -        <activity android:configChanges="keyboardHidden|orientation|screenLayout|uiMode|screenSize" android:exported="false" android:launchMode="singleTop" android:name="com.oplus.camera.setting.AppConfigSetActivity" android:permission="oplus.permission.OPLUS_COMPONENT_SAFE" android:resizeableActivity="true" android:screenOrientation="behind" android:showWhenLocked="true" android:theme="@style/AppNoTitleTheme.PreferenceFragment">
 +        <activity android:configChanges="keyboardHidden|orientation|screenLayout|uiMode|screenSize" android:exported="false" android:launchMode="singleTop" android:name="com.oplus.camera.setting.AppConfigSetActivity" android:resizeableActivity="true" android:screenOrientation="behind" android:showWhenLocked="true" android:theme="@style/AppNoTitleTheme.PreferenceFragment">
              <intent-filter>
@@ -87,7 +88,7 @@ index d891382c4ad384f386be26beb63234ba8d8c6fc7..edb3dbbc39133eefa8edb2c35095655c
              <intent-filter>
                  <action android:name="oplus.intent.action.APP_SETTINGS"/>
                  <category android:name="android.intent.category.DEFAULT"/>
-@@ -369,7 +369,7 @@
+@@ -401,7 +401,7 @@
              </intent-filter>
              <meta-data android:name="com.android.settings.APP_PRIORITY" android:value="30010"/>
          </activity>
@@ -96,7 +97,7 @@ index d891382c4ad384f386be26beb63234ba8d8c6fc7..edb3dbbc39133eefa8edb2c35095655c
              <intent-filter>
                  <action android:name="com.oplus.setting.ai.action.SETTING_ENTRANCE"/>
                  <category android:name="android.intent.category.DEFAULT"/>
-@@ -382,7 +382,7 @@
+@@ -414,7 +414,7 @@
              <meta-data android:name="com.oplus.setting.ai.PROVIDER" android:value="com.oplus.ai.camera.visibility_attr_provider"/>
              <meta-data android:name="com.oplus.setting.ai.PRIORITY" android:value="1"/>
          </activity>
@@ -105,7 +106,7 @@ index d891382c4ad384f386be26beb63234ba8d8c6fc7..edb3dbbc39133eefa8edb2c35095655c
              <intent-filter>
                  <action android:name="oplus.intent.action.APPDebug"/>
                  <category android:name="android.intent.category.DEFAULT"/>
-@@ -400,12 +400,12 @@
+@@ -432,7 +432,7 @@
                  <action android:name="android.intent.action.CAMERA_BUTTON"/>
              </intent-filter>
          </receiver>
@@ -114,13 +115,7 @@ index d891382c4ad384f386be26beb63234ba8d8c6fc7..edb3dbbc39133eefa8edb2c35095655c
              <intent-filter>
                  <action android:name="com.oplusos.sau.DATARES_UPDATE"/>
              </intent-filter>
-         </receiver>
--        <receiver android:exported="false" android:name="com.oplus.camera.PreLoadReceiver" android:permission="oplus.permission.OPLUS_COMPONENT_SAFE">
-+        <receiver android:exported="false" android:name="com.oplus.camera.PreLoadReceiver">
-             <intent-filter>
-                 <action android:name="com.oplus.action.PRE_LOAD_CAMERA"/>
-             </intent-filter>
-@@ -442,12 +442,12 @@
+@@ -469,12 +469,12 @@
                  <category android:name="android.intent.category.DEFAULT"/>
              </intent-filter>
          </activity>
@@ -135,7 +130,7 @@ index d891382c4ad384f386be26beb63234ba8d8c6fc7..edb3dbbc39133eefa8edb2c35095655c
              <intent-filter>
                  <action android:name="com.camera.action.START_APS_SERVICE"/>
              </intent-filter>
-@@ -470,22 +470,22 @@
+@@ -497,22 +497,22 @@
                  <category android:name="android.intent.category.DEFAULT"/>
              </intent-filter>
          </activity>
@@ -164,7 +159,7 @@ index d891382c4ad384f386be26beb63234ba8d8c6fc7..edb3dbbc39133eefa8edb2c35095655c
          <service android:enabled="true" android:exported="false" android:name="com.oplus.camera.feature.defer.js.OffScreenDeferJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
          <service android:exported="true" android:name="com.oplus.camera.migration.CameraBRPluginService" android:permission="com.oplus.permission.safe.BACKUP">
              <meta-data android:name="uniqueID" android:value="1880"/>
-@@ -498,7 +498,7 @@
+@@ -525,7 +525,7 @@
              </intent-filter>
          </service>
          <activity android:name="com.customer.feedback.sdk.activity.FeedbackActivity"/>
@@ -173,7 +168,7 @@ index d891382c4ad384f386be26beb63234ba8d8c6fc7..edb3dbbc39133eefa8edb2c35095655c
              <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/provider_file_paths"/>
          </provider>
          <provider android:authorities="com.oplus.camera.entry" android:exported="true" android:name="com.oplus.camera.entry.EntryProvider"/>
-@@ -508,7 +508,7 @@
+@@ -537,7 +537,7 @@
          <provider android:authorities="com.oplus.camera.common.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="androidx.core.content.FileProvider">
              <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/provider_common_file_paths"/>
          </provider>
@@ -182,7 +177,7 @@ index d891382c4ad384f386be26beb63234ba8d8c6fc7..edb3dbbc39133eefa8edb2c35095655c
          <provider android:authorities="com.oplus.camera.fluid.fluidCardWidgetProvider" android:enabled="true" android:exported="true" android:name="com.oplus.camera.feature.basic.fluid.FluidCardWidgetProvider" android:permission="com.oplus.permission.safe.ASSISTANT">
              <intent-filter>
                  <action android:name="com.oplus.seedling.action.SEEDLING_CARD"/>
-@@ -516,8 +516,8 @@
+@@ -545,8 +545,8 @@
              <meta-data android:name="oplus.seedling.provider" android:value="DeviceSeedling2Card.upk"/>
          </provider>
          <meta-data android:name="com.oplus.ocs.card.AUTH_CODE" android:value="ADBFAiAYWRn8nhDUhmNo5Zt+i5lT/VqgTcu+RmDbpdOscWXFkgIhALicg4s4SeWJZQTem2ZcvHrMeCL8OMlMTTZ6eoBvOS5YbJHqIw=="/>
@@ -191,11 +186,11 @@ index d891382c4ad384f386be26beb63234ba8d8c6fc7..edb3dbbc39133eefa8edb2c35095655c
 +        <provider android:authorities="com.oplus.camera.gallery.info.provider" android:exported="true" android:name="com.oplus.camera.component.CameraInfoProvider"/>
 +        <provider android:authorities="com.oplus.ai.camera.visibility_attr_provider" android:exported="true" android:grantUriPermissions="true" android:name="com.oplus.camera.setting.AiCameraVisibleProvider"/>
          <property android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY" android:value="true"/>
-         <uses-library android:name="com.oplus.camera.unit.sdk" android:required="false"/>
-         <provider android:authorities="com.oplus.camera.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="com.oplus.scanengine.router.ShareFileProvider">
-@@ -559,7 +559,7 @@
+         <activity android:configChanges="locale|keyboardHidden|orientation|screenLayout|uiMode|screenSize" android:exported="false" android:launchMode="singleTop" android:name="com.oplus.camera.privacypolicy.CameraPrivacyPolicyActivity" android:screenOrientation="behind" android:theme="@style/CameraPrivacyPolicyTheme">
+             <intent-filter>
+@@ -609,7 +609,7 @@
          <meta-data android:name="com.oplus.support:api-adapter" android:value="13.0.0"/>
-         <meta-data android:name="protocol_version_codes" android:value="207"/>
+         <meta-data android:name="protocol_version_codes" android:value="209"/>
          <meta-data android:name="com.oplus.appplatform:sysapi" android:value="13.0.4"/>
 -        <provider android:authorities="com.oplus.camera.oplus.epona" android:directBootAware="true" android:exported="true" android:multiprocess="true" android:name="com.oplus.epona.internal.EponaProvider" android:permission="com.oplus.permission.safe.SECURITY"/>
 +        <provider android:authorities="com.oplus.camera.oplus.epona" android:directBootAware="true" android:exported="true" android:multiprocess="true" android:name="com.oplus.epona.internal.EponaProvider"/>

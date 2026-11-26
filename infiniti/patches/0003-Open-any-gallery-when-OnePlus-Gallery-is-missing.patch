@@ -649,19 +649,19 @@ index 0000000000000000000000000000000000000000..d5f93759aa0741ab01ddc89b272622aa
 +    return-void
 +.end method
 diff --git a/smali_classes12/com/oplus/camera/helper/GalleryHelper.smali b/smali_classes12/com/oplus/camera/helper/GalleryHelper.smali
-index 40c05e4ecfc033c88b4196c94620af39dc700496..c16774361a8ee015e299be400cbd3e418eb2508e 100644
+index 91297d2..d35c3d6 100644
 --- a/smali_classes12/com/oplus/camera/helper/GalleryHelper.smali
 +++ b/smali_classes12/com/oplus/camera/helper/GalleryHelper.smali
-@@ -6041,7 +6041,7 @@
+@@ -4390,7 +4390,7 @@
  .end method
  
- .method public final q(Landroid/content/Intent;ZLandroid/net/Uri;)V
+ .method public final p(Landroid/content/Intent;ZLandroid/net/Uri;)V
 -    .locals 2
 +    .locals 6
  
      .line 1
-     new-instance v0, Ll6/kd;
-@@ -6161,6 +6161,22 @@
+     new-instance v0, Lve/d;
+@@ -4510,6 +4510,21 @@
  
      .line 61
      :cond_0
@@ -677,10 +677,9 @@ index 40c05e4ecfc033c88b4196c94620af39dc700496..c16774361a8ee015e299be400cbd3e41
 +
 +    move-result-object v3
 +
-+    iget-object v4, p0, Lcom/oplus/camera/helper/GalleryHelper;->t:Lcom/oplus/camera/common/view/ThumbnailImageTransitionView;
++    iget-object v4, p0, Lcom/oplus/camera/helper/GalleryHelper;->s:Lcom/oplus/camera/common/view/ThumbnailImageTransitionView;
 +
 +    invoke-static {v2, p3, v3, v4}, Lco/aospa/camera/AnyGallery;->open(Landroid/app/Activity;Landroid/net/Uri;Ljava/lang/String;Landroid/view/View;)V
-+
-     new-instance p0, Luf/b;
+     const-string p0, "GalleryHelper"
  
      .line 62

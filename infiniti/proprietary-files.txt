@@ -1,4 +1,4 @@
-# All blobs are extracted from OnePlus 15 CPH2745_16.0.10.601(EX01), unless pinned and noted otherwise
+# All blobs are extracted from OnePlus 15 CPH2745_17.0.1.201(EX01), unless pinned and noted otherwise
 
 # Camera
 my_product/app/OplusCamera/OplusCamera.apk:system_ext/priv-app/OplusCamera/OplusCamera.apk;OVERRIDES=Aperture,Camera2,GoogleCameraGo
@@ -13,6 +13,7 @@ my_product/lib64/libAncHumanSegFigureFusion-jni.so:system_ext/lib64/libAncHumanS
 my_product/lib64/libAncHumanVideo-jni.so:system_ext/lib64/libAncHumanVideo-jni.so
 my_product/lib64/libApsAICompositionJni.so:system_ext/lib64/libApsAICompositionJni.so
 my_product/lib64/libApsFaceBeautyPreviewProductJni.so:system_ext/lib64/libApsFaceBeautyPreviewProductJni.so;FIX_SONAME
+my_product/lib64/libApsAITranslateJni.so:system_ext/lib64/libApsAITranslateJni.so
 my_product/lib64/libApsSuperEISPreviewJni.so:system_ext/lib64/libApsSuperEISPreviewJni.so
 my_product/lib64/libAvatarEngineRender.so:system_ext/lib64/libAvatarEngineRender.so
 my_product/lib64/libAvatarEngineRenderNative.so:system_ext/lib64/libAvatarEngineRenderNative.so
@@ -23,13 +24,14 @@ my_product/lib64/libHdrTransform-platform-jni.so:system_ext/lib64/libHdrTransfor
 my_product/lib64/libMsEffectSdk.so:system_ext/lib64/libMsEffectSdk.so
 my_product/lib64/libOplusBlurPreviewJNI.so:system_ext/lib64/libOplusBlurPreviewJNI.so
 my_product/lib64/libOplusStringJNI.so:system_ext/lib64/libOplusStringJNI.so
+my_product/lib64/libPalette-Jni.so:system_ext/lib64/libPalette-Jni.so
 my_product/lib64/libSuperTextWrapper.so:system_ext/lib64/libSuperTextWrapper.so;MODULE_SUFFIX=_system_ext
 my_product/lib64/libXDocProcessSDK-jni.so:system_ext/lib64/libXDocProcessSDK-jni.so
 my_product/lib64/libXDocProcessSDK.so:system_ext/lib64/libXDocProcessSDK.so;MODULE_SUFFIX=_system_ext
 my_product/lib64/libYTCommon.so:system_ext/lib64/libYTCommon.so;MODULE_SUFFIX=_system_ext
 my_product/lib64/libarcsoft_panorama_burstcapture.so:system_ext/lib64/libarcsoft_panorama_burstcapture.so
 my_product/lib64/libarcsoft_wideselfie.so:system_ext/lib64/libarcsoft_wideselfie.so
-my_product/lib64/libdolbyeffect_4.1.so:system_ext/lib64/libdolbyeffect_4.1.so
+my_product/lib64/libdolbyeffect_5.0.so:system_ext/lib64/libdolbyeffect_5.0.so
 my_product/lib64/libextendfile.so:system_ext/lib64/libextendfile.so;MODULE_SUFFIX=_system_ext
 my_product/lib64/libjni_burstpmk.so:system_ext/lib64/libjni_burstpmk.so
 my_product/lib64/libjni_wideselfie.so:system_ext/lib64/libjni_wideselfie.so
@@ -37,7 +39,7 @@ my_product/lib64/libjnisingleblur_api.so:system_ext/lib64/libjnisingleblur_api.s
 my_product/lib64/libjnistblur_api.so:system_ext/lib64/libjnistblur_api.so;FIX_SONAME
 my_product/lib64/liblivephoto.frc.jni.so:system_ext/lib64/liblivephoto.frc.jni.so
 my_product/lib64/libmpbase.so:system_ext/lib64/libmpbase.so;MODULE_SUFFIX=_system_ext
-my_product/lib64/liboplusdolbyeffect_4.1.so:system_ext/lib64/liboplusdolbyeffect_4.1.so
+my_product/lib64/liboplusdolbyeffect_5.0.so:system_ext/lib64/liboplusdolbyeffect_5.0.so
 my_product/lib64/libsingle_camera_bokeh2_native.so:system_ext/lib64/libsingle_camera_bokeh2_native.so
 my_product/lib64/libsingle_camera_bokeh_native.so:system_ext/lib64/libsingle_camera_bokeh_native.so
 my_product/lib64/libst_mobile.so:system_ext/lib64/libst_mobile.so
@@ -50,7 +52,6 @@ odm/etc/camera/livephoto_coverenhancer/models/license_release_gallery.lic
 odm/etc/camera/model/license.lic
 odm/etc/camera/singleblur/license_release.license
 odm/lib64/libOplusSecurity.so
-odm/lib64/libPDParamParser.so;DISABLE_CHECKELF
 odm/lib64/libalogencrypt.so
 system/app/ExtensionsService/ExtensionsService.apk
 system/etc/permissions/privapp-permissions-oplus.xml

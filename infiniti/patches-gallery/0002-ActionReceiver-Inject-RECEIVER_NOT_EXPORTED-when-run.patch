@@ -10,12 +10,12 @@ E AndroidRuntime: java.lang.SecurityException: com.oneplus.gallery: One of RECEI
  1 file changed, 10 insertions(+)
 
 diff --git a/smali_classes2/com/oplus/gallery/foundation/uikit/broadcast/bus/ActionReceiver.smali b/smali_classes2/com/oplus/gallery/foundation/uikit/broadcast/bus/ActionReceiver.smali
-index 4f7e430..2ea4fa7 100644
+index 9a4a428..c3c6756 100644
 --- a/smali_classes2/com/oplus/gallery/foundation/uikit/broadcast/bus/ActionReceiver.smali
 +++ b/smali_classes2/com/oplus/gallery/foundation/uikit/broadcast/bus/ActionReceiver.smali
-@@ -189,6 +189,16 @@
-     .line 61
-     iget v7, v0, Lcom/oplus/aiunit/vision/rx0;->c:I
+@@ -152,6 +152,16 @@
+     .line 62
+     iget v7, v0, Lcom/oplus/aiunit/vision/fw0;->c:I
  
 +    # --- START PATCH: conditionally add RECEIVER_NOT_EXPORTED (0x4) ---
 +    and-int/lit8 v0, v7, 0x6        # 0x6 = 0x2 | 0x4 (both export flags)
@@ -29,7 +29,4 @@ index 4f7e430..2ea4fa7 100644
 +
      move-object v3, p0
  
-     .line 64
--- 
-2.55.0
-
+     .line 65

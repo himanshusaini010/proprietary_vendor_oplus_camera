@@ -28,7 +28,6 @@ from extract_utils.main import (
     ExtractUtilsModule,
 )
 from extract_utils.utils import Color, color_print, run_cmd
-from native_winbuff_fixup import patch_native_win_buff_exchange_file
 
 def lib_fixup_system_ext_suffix(lib: str, partition: str, *args, **kwargs):
     if partition != 'system_ext':
@@ -55,9 +54,6 @@ lib_fixups: lib_fixups_user_type = {
     ): lib_fixup_system_ext_suffix,
     'libc++_shared': lib_fixup_remove,
 }
-
-def blob_fixup_native_winbuff_exchange(ctx, file, file_path, *args, **kwargs):
-    patch_native_win_buff_exchange_file(file_path)
 
 def blob_fixup_opluscamera_privapp_linker_ns(
     ctx, file, file_path, *args, tmp_dir=None, **kwargs
@@ -206,12 +202,13 @@ def verify(label: str, *checks: Check):
 
 OPLUSCAMERA_CHECKS = (
     # patches/0001: OPlus fonts swapped for the system default typeface.
-    # Infiniti's TypeFaceUtil landed at t7/n3 (aston's d6/t3; the base typeface
-    # cache field it read is Lt7/j0;->a).
+    # Infiniti's TypeFaceUtil is at qa/x3 on COS 17 (t7/n3 on COS 16; the base
+    # typeface cache field it read is Lqa/n0;->a).
     Check(
         '0001 default font',
-        'Landroid/graphics/Typeface;->DEFAULT:Landroid/graphics/Typeface;',
-        'smali/t7/n3.smali',
+        'Lqa/n0;->a:Landroid/graphics/Typeface;',
+        'smali/qa/x3.smali',
+        False,
     ),
     # patches/0002: the oplus-only android:permission attributes are removed.
     Check(
@@ -237,12 +234,19 @@ OPLUSCAMERA_CHECKS = (
 )
 
 SDK_CHECKS = (
-    # patches-sdk/0001: library load guard field in ApsHelper and friends.
-    Check('0001 fixes', '.field private static sLibraryLoaded:Z'),
-    # patches-sdk/0002: facebeauty probes the system_ext lib path.
+    # patches-sdk/0001: static guard fields lose their explicit initializers.
+    Check(
+        '0001 fixes',
+        '.field private static sbHasSetUx:Z = false',
+        'smali/com/oplus/ocs/camera/UxThreadPool.smali',
+        False,
+    ),
+    # patches-sdk/0002: facebeauty probes the system_ext lib path. COS 17 builds
+    # it from ApsUtils.getCameraAppLibDirectory(), which is /product/lib64.
     Check(
         '0002 facebeauty probe path',
-        '/system_ext/lib64/libApsFaceBeautyPreviewProductJni.so',
+        'const-string v1, "/system_ext/lib64"',
+        'smali/com/oplus/camera/facebeauty/OplusFaceBeautyPreview.smali',
     ),
 )
 
@@ -266,13 +270,13 @@ GALLERY_CHECKS = (
     Check(
         '0004 live photos',
         'Report the Olive features as supported',
-        'smali/com/oplus/aiunit/vision/u9a.smali',
+        'smali/com/oplus/aiunit/vision/isb.smali',
     ),
     # patches-gallery/0005: no AI Editor in the photo editor menu.
     Check(
         '0005 AI Editor removed',
         'Only keep the menu, without the AI tools',
-        'smali_classes2/com/oplus/aiunit/vision/c3p.smali',
+        'smali_classes10/com/oplus/gallery/photoeditor/editingvvm/menu/MenuVM.smali',
     ),
 )
 
@@ -360,8 +364,6 @@ blob_fixups = {
     'system_ext/lib64/libAPSClient-cmd-jni.so': blob_fixup()
         .binary_regex_replace(b'libHeifEncoderWrapper\\.so', b'xibHeifEncoderWrapper.so')
         .binary_regex_replace(b'libNativeWinBuffExchange\\.so', b'xibNativeWinBuffExchange.so'),
-    'system_ext/lib64/libNativeWinBuffExchange.so': blob_fixup()
-        .call(blob_fixup_native_winbuff_exchange),
     'system_ext/lib64/libAPSClient-cmd-jni-extension.oplus.so': blob_fixup()
         .binary_regex_replace(b'libHeifEncoderWrapper\\.so', b'xibHeifEncoderWrapper.so')
         .binary_regex_replace(b'libNativeWinBuffExchange\\.so', b'xibNativeWinBuffExchange.so'),

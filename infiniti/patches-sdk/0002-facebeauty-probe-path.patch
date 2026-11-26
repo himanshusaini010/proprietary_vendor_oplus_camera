@@ -3,10 +3,17 @@ Subject: [PATCH] facebeauty: Probe the preview JNI in system_ext
 
 ---
 diff --git a/smali/com/oplus/camera/facebeauty/OplusFaceBeautyPreview.smali b/smali/com/oplus/camera/facebeauty/OplusFaceBeautyPreview.smali
+index c2dce7a..7914432 100644
 --- a/smali/com/oplus/camera/facebeauty/OplusFaceBeautyPreview.smali
 +++ b/smali/com/oplus/camera/facebeauty/OplusFaceBeautyPreview.smali
-@@ -18,3 +18,3 @@
+@@ -16,9 +16,7 @@
  
--    const-string v3, "/product/lib64/libApsFaceBeautyPreviewProductJni.so"
-+    const-string v3, "/system_ext/lib64/libApsFaceBeautyPreviewProductJni.so"
+     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+ 
+-    invoke-static {}, Lcom/oplus/ocs/camera/consumer/apsAdapter/adapter/ApsUtils;->getCameraAppLibDirectory()Ljava/lang/String;
+-
+-    move-result-object v1
++    const-string v1, "/system_ext/lib64"
+ 
+     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
  

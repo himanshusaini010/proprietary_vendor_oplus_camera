@@ -3,11 +3,11 @@ From: inferno0230 <mail@inferno0230.in>
 Subject: [PATCH 4/4] gallery: Enable Live Photos
 
 ---
-diff --git a/smali/com/oplus/aiunit/vision/u9a.smali b/smali/com/oplus/aiunit/vision/u9a.smali
-index 797efaf..19df6a9 100644
---- a/smali/com/oplus/aiunit/vision/u9a.smali
-+++ b/smali/com/oplus/aiunit/vision/u9a.smali
-@@ -197,6 +197,47 @@
+diff --git a/smali/com/oplus/aiunit/vision/isb.smali b/smali/com/oplus/aiunit/vision/isb.smali
+index a5b78e9..468a0a5 100644
+--- a/smali/com/oplus/aiunit/vision/isb.smali
++++ b/smali/com/oplus/aiunit/vision/isb.smali
+@@ -156,6 +156,47 @@
      .annotation runtime Lkotlin/jvm/JvmStatic;
      .end annotation
  
@@ -53,5 +53,5 @@ index 797efaf..19df6a9 100644
 +
 +    :goto_olive_skip
      .line 1
-     const-string v0, "configId"
+     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
  
