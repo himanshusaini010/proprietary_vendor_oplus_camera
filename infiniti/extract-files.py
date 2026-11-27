@@ -52,7 +52,6 @@ lib_fixups: lib_fixups_user_type = {
         'libmpbase',
         'libextendfile',
     ): lib_fixup_system_ext_suffix,
-    'libc++_shared': lib_fixup_remove,
 }
 
 def blob_fixup_opluscamera_privapp_linker_ns(

@@ -4639,6 +4639,7 @@ cc_prebuilt_library_shared {
                 "proprietary/odm/lib64/libCaptureBokeh.so",
             ],
             shared_libs: [
+                "libc++_shared",
                 "liblog",
                 "libz",
                 "libc",
@@ -4694,6 +4695,7 @@ cc_prebuilt_library_shared {
                 "libui",
                 "libutils",
                 "libnativewindow",
+                "libc++_shared",
                 "libGLESv3",
                 "libEGL",
                 "libm",
@@ -5267,6 +5269,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "liblog",
                 "libdl",
+                "libc++_shared",
                 "libc",
                 "libm",
             ],
@@ -5340,6 +5343,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "liblog",
                 "libdl",
+                "libc++_shared",
                 "libcdsprpc",
                 "libm",
                 "libc",
@@ -5485,6 +5489,7 @@ cc_prebuilt_library_shared {
                 "proprietary/odm/lib64/libalCFR.so",
             ],
             shared_libs: [
+                "libc++_shared",
                 "liblog",
                 "libc",
                 "libm",
@@ -5768,6 +5773,7 @@ cc_prebuilt_library_shared {
                 "libarcsoft_smart_denoise",
                 "libmpbase",
                 "libm",
+                "libc++_shared",
                 "libdl",
                 "libc",
             ],
@@ -6288,6 +6294,7 @@ cc_prebuilt_library_shared {
                 "libz",
                 "libdl",
                 "libm",
+                "libc++_shared",
                 "libc",
             ],
         },
