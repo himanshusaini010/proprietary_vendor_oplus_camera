@@ -866,7 +866,6 @@ PRODUCT_PACKAGES += \
     libopluscfgpolicy \
     liboplusdolbyeffect_5.0 \
     liboplusheifwriter \
-    liboplushwui_jni \
     libortc_so.oplus \
     libsatellite_audio_jni.oplus \
     libsingle_camera_bokeh2_native \

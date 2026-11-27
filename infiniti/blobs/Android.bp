@@ -3753,43 +3753,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "liboplushwui_jni",
-    owner: "oplus/camera/infiniti",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/system_ext/lib64/liboplushwui_jni.so",
-            ],
-            shared_libs: [
-                "libutils",
-                "libbinder",
-                "libutilscallstack",
-                "libbase",
-                "libandroid",
-                "libandroid_runtime",
-                "libui",
-                "libhwui",
-                "libgui",
-                "libandroidfw",
-                "liblog",
-                "libharfbuzz_ng",
-                "libminikin",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    system_ext_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libortc_so.oplus",
     owner: "oplus/camera/infiniti",
     strip: {
