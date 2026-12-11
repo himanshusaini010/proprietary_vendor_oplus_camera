@@ -538,8 +538,5 @@
 # (e.g. Google Camera App)
 /mnt/vendor/dsp/fastrpc_shell_3                                              u:object_r:public_adsprpcd_file:s0
 
-# Secure FastRPC
-/dev/adsprpc\-smd\-secure -c u:object_r:vendor_secure_fastrpc_device:s0
-
 # NSP FastRPC
 /dev/fastrpc\-nsp1000 -c u:object_r:vendor_nsp_fastrpc_device:s0
