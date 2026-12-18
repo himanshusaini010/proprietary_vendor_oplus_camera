@@ -10,6 +10,7 @@ soong_namespace {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "vendor.oplus.hardware.cameraextension@1.0",
     owner: "oplus/camera/benz",
     strip: {
@@ -37,6 +38,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libAPSClient-alog-jni",
     owner: "oplus/camera/benz",
     strip: {
@@ -65,6 +67,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libAPSClient-cmd-jni-extension.oplus",
     owner: "oplus/camera/benz",
     strip: {
@@ -93,6 +96,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libAPSClient-cmd-jni",
     owner: "oplus/camera/benz",
     strip: {
@@ -121,6 +125,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libAPSClient-jni",
     owner: "oplus/camera/benz",
     strip: {
@@ -149,6 +154,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libAncFilter_jni",
     owner: "oplus/camera/benz",
     strip: {
@@ -173,6 +179,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libAncHumBokeh-jni",
     owner: "oplus/camera/benz",
     strip: {
@@ -198,6 +205,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libAncHumanDoubleExposure-jni",
     owner: "oplus/camera/benz",
     strip: {
@@ -226,6 +234,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libAncHumanRetain-jni_v2",
     owner: "oplus/camera/benz",
     strip: {
@@ -254,6 +263,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libAncHumanSegFigureFusion-jni",
     owner: "oplus/camera/benz",
     strip: {
@@ -282,6 +292,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libAncHumanVideo-jni",
     owner: "oplus/camera/benz",
     strip: {
@@ -307,6 +318,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libApsFaceBeautyPreviewProductJni",
     owner: "oplus/camera/benz",
     strip: {
@@ -338,6 +350,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libApsSuperEISPreviewJni",
     owner: "oplus/camera/benz",
     strip: {
@@ -369,6 +382,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libAvatarEngineRender",
     owner: "oplus/camera/benz",
     strip: {
@@ -398,6 +412,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libAvatarEngineRenderNative",
     owner: "oplus/camera/benz",
     strip: {
@@ -428,6 +443,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libCombineLut",
     owner: "oplus/camera/benz",
     strip: {
@@ -454,6 +470,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libCombineLutJni",
     owner: "oplus/camera/benz",
     strip: {
@@ -486,6 +503,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libFileExtender-jni",
     owner: "oplus/camera/benz",
     strip: {
@@ -514,6 +532,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libHdrTransform-platform-jni",
     owner: "oplus/camera/benz",
     strip: {
@@ -542,6 +561,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libHeifEncoderWrapper",
     owner: "oplus/camera/benz",
     strip: {
@@ -579,6 +599,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libHeifWinBufExchg-jni",
     owner: "oplus/camera/benz",
     strip: {
@@ -611,6 +632,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libMsEffectSdk",
     owner: "oplus/camera/benz",
     strip: {
@@ -638,6 +660,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libNativeWinBuffExchange",
     owner: "oplus/camera/benz",
     strip: {
@@ -669,6 +692,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libOplusBlurPreviewJNI",
     owner: "oplus/camera/benz",
     strip: {
@@ -695,6 +719,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libOplusStringJNI-extension.oplus",
     owner: "oplus/camera/benz",
     strip: {
@@ -722,6 +747,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libOplusStringJNI",
     owner: "oplus/camera/benz",
     strip: {
@@ -749,6 +775,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libSuperTextWrapper_system_ext",
     stem: "libSuperTextWrapper",
     owner: "oplus/camera/benz",
@@ -778,6 +805,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libXDocProcessSDK-jni",
     owner: "oplus/camera/benz",
     strip: {
@@ -804,6 +832,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libXDocProcessSDK_system_ext",
     stem: "libXDocProcessSDK",
     owner: "oplus/camera/benz",
@@ -833,6 +862,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libYTCommon_system_ext",
     stem: "libYTCommon",
     owner: "oplus/camera/benz",
@@ -860,6 +890,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libapssuspend-jni.oplus",
     owner: "oplus/camera/benz",
     strip: {
@@ -888,6 +919,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libarcsoft_panorama_burstcapture",
     owner: "oplus/camera/benz",
     strip: {
@@ -912,6 +944,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libarcsoft_wideselfie",
     owner: "oplus/camera/benz",
     strip: {
@@ -937,6 +970,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libbase-stock",
     owner: "oplus/camera/benz",
     strip: {
@@ -962,6 +996,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libbsproxy",
     owner: "oplus/camera/benz",
     strip: {
@@ -990,6 +1025,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libcsextimpl",
     owner: "oplus/camera/benz",
     strip: {
@@ -1064,6 +1100,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libextendfile_system_ext",
     stem: "libextendfile",
     owner: "oplus/camera/benz",
@@ -1089,6 +1126,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libjni_burstpmk",
     owner: "oplus/camera/benz",
     strip: {
@@ -1118,6 +1156,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libjni_wideselfie",
     owner: "oplus/camera/benz",
     strip: {
@@ -1146,6 +1185,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libjnisingleblur_api",
     owner: "oplus/camera/benz",
     strip: {
@@ -1174,6 +1214,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libjnistblur_api",
     owner: "oplus/camera/benz",
     strip: {
@@ -1202,6 +1243,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "liblivephoto.frc.jni",
     owner: "oplus/camera/benz",
     strip: {
@@ -1231,6 +1273,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libmpbase_system_ext",
     stem: "libmpbase",
     owner: "oplus/camera/benz",
@@ -1253,6 +1296,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "liboplus-uah-client_system_ext",
     stem: "liboplus-uah-client",
     owner: "oplus/camera/benz",
@@ -1284,6 +1328,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "liboplusheifwriter",
     owner: "oplus/camera/benz",
     strip: {
@@ -1324,6 +1369,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "liboplushwui_jni",
     owner: "oplus/camera/benz",
     strip: {
@@ -1356,6 +1402,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libortc_so.oplus",
     owner: "oplus/camera/benz",
     strip: {
@@ -1381,6 +1428,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libsatellite_audio_jni.oplus",
     owner: "oplus/camera/benz",
     strip: {
@@ -1407,6 +1455,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libsingle_camera_bokeh2_native",
     owner: "oplus/camera/benz",
     strip: {
@@ -1435,6 +1484,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libsingle_camera_bokeh_native",
     owner: "oplus/camera/benz",
     strip: {
@@ -1463,6 +1513,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libsoundtouch.oplus",
     owner: "oplus/camera/benz",
     strip: {
@@ -1488,6 +1539,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libsoundtouch_jni.oplus",
     owner: "oplus/camera/benz",
     strip: {
@@ -1513,6 +1565,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libsqlcipher",
     owner: "oplus/camera/benz",
     strip: {
@@ -1537,6 +1590,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libst_mobile",
     owner: "oplus/camera/benz",
     strip: {
@@ -1564,6 +1618,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libst_sticker_jni",
     owner: "oplus/camera/benz",
     strip: {
@@ -1592,6 +1647,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libsuperNight.oplus",
     owner: "oplus/camera/benz",
     strip: {
@@ -1617,6 +1673,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "vendor.oplus.hardware.cameraMDM@1.0",
     owner: "oplus/camera/benz",
     strip: {
@@ -1645,6 +1702,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    allow_undefined_symbols: true,
     name: "libOplusSecurity",
     owner: "oplus/camera/benz",
     strip: {
@@ -1735,4 +1793,29 @@ dex_import {
         "proprietary/system_ext/framework/com.oplus.camera.unit.sdk.jar",
     ],
     system_ext_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libalogencrypt",
+    owner: "oplus/camera/benz",
+    allow_undefined_symbols: true,
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/odm/lib64/libalogencrypt.so",
+            ],
+            shared_libs: [
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    device_specific: true,
 }

@@ -83,3 +83,4 @@ system_ext/lib64/libsqlcipher.so
 
 # Gallery
 my_stock/priv-app/OppoGallery2/OppoGallery2.apk:system_ext/priv-app/OppoGallery2/OppoGallery2.apk
+odm/lib64/libalogencrypt.so

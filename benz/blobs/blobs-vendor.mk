@@ -71,6 +71,7 @@ PRODUCT_PACKAGES += \
     libsuperNight.oplus \
     vendor.oplus.hardware.cameraMDM@1.0 \
     libOplusSecurity \
+    libalogencrypt \
     ExtensionsService \
     OplusAppPlatform \
     OplusCamera \
