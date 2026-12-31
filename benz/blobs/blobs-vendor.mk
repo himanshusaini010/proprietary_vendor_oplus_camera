@@ -78,3 +78,5 @@ PRODUCT_PACKAGES += \
     OppoGallery2 \
     com.oplus.camera.unit.sdk.adapter \
     com.oplus.camera.unit.sdk
+
+PRODUCT_PACKAGES += libmsnativefilter

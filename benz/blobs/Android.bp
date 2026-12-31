@@ -1819,3 +1819,15 @@ cc_prebuilt_library_shared {
     prefer: true,
     device_specific: true,
 }
+
+cc_prebuilt_library_shared {
+    name: "libmsnativefilter",
+    shared_libs: ["libEGL", "libGLESv2", "libc", "libdl", "liblog", "libm", "libz"],
+    owner: "oplus",
+    strip: { none: true },
+    target: {
+        android_arm64: { srcs: ["proprietary/odm/lib64/libmsnativefilter.so"] },
+    },
+    compile_multilib: "64",
+    device_specific: true,
+}
